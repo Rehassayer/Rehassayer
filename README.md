@@ -45,8 +45,8 @@ Outside work I build full-stack side projects to try new tools and patterns.
 ### GitHub activity
 
 <p>
-  <img alt="GitHub stats" height="160" src="https://github-readme-stats.vercel.app/api?username=Rehassayer&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <img alt="Top languages" height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rehassayer&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+  <img alt="GitHub stats" height="160" src="https://github-readme-stats.vercel.app/api?username=Rehassayer&show_icons=true&theme=github_dark&hide_border=true" />
+  <img alt="Top languages" height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rehassayer&layout=compact&theme=github_dark&hide_border=true&langs_count=6&hide=html,css" />
 </p>
 <p>
   <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=Rehassayer&theme=github-dark-blue&hide_border=true" />
